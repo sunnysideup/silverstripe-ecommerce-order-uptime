@@ -2,6 +2,7 @@
 
 namespace Sunnysideup\OrderUptime;
 
+use DateTime;
 use SilverStripe\Control\Controller;
 use SilverStripe\Control\HTTPRequest;
 use SilverStripe\Control\HTTPResponse;
@@ -73,7 +74,7 @@ class OrderStatusLogSubmittedCreationMonitorController extends Controller
 
         // Use SilverStripe's DBDatetime for mockability (useful for unit tests)
         $nowStr = DBDatetime::now()->getValue();
-        $now    = new \DateTime($nowStr);
+        $now    = new DateTime($nowStr);
 
         // --- Adaptive widening loop -------------------------------------------
         $historicalCounts = [];
@@ -211,7 +212,7 @@ class OrderStatusLogSubmittedCreationMonitorController extends Controller
     /**
      * Gather creation counts for the same timeframe over the past $weeks weeks.
      */
-    private function gatherHistoricalCounts(\DateTime $now, int $weeks, int $windowHrs): array
+    private function gatherHistoricalCounts(DateTime $now, int $weeks, int $windowHrs): array
     {
         $results = [];
 
