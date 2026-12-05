@@ -8,11 +8,17 @@
 [![License](https://poser.pugx.org/sunnysideup/ecommerce-order-uptime/license)](https://packagist.org/packages/sunnysideup/ecommerce-order-uptime)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/ecommerce-order-uptime/d/monthly)](https://packagist.org/packages/sunnysideup/ecommerce-order-uptime)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/ecommerce-order-uptime/classes.xhtml)
+1. install as per usual.
+2. set your allowed ips
+3. 
+4. browse to `/orderstatuslogsubmitted-monitor` and see the results 
+   (you get more results when logged-in as admin)
+
+### Outstanding issues (Silverstripe 6 review)
+
+- composer.json: `sunnysideup/ecommerce` (OrderStatusLogSubmitted, EcommerceCountry) is used but not declared in `require`; it must be installed by the host project - minor.
 
 ## Requirements
 
